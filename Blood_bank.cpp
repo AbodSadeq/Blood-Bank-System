@@ -182,7 +182,6 @@ int main() {
 		}
 
 		abod.choose(chose);
-		cout << "i use fetch";
 	}
 }
 

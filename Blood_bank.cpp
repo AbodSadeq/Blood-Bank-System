@@ -183,6 +183,5 @@ int main() {
 
 		abod.choose(chose);
 	}
-	cout << "this is first commit by use git" << el;
 }
 
